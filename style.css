@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:wght@700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+body {
+    height: 100vh;
+    box-sizing: border-box;
+    /*/background-color: #1A1A1A;*/
+    background: linear-gradient(to bottom, #BDBDBD, #383838);
+    /* color: #00AFFF; essa cor quero usar na fonte */
+    color: white
+    
+}
+
+strong{
+    color: #00AFFF;
+}
+
+
+.apresentacao {
+    margin: 20%; 
+    display: flex;
+    text-align: center;
+    margin: 10% 15%;
+}
+
+.imagem_teste img {
+    width: 80%;
+    height: 100%;
+    border-radius: 100px;
+    object-fit: cover;
+}
+
+.apresentacao_conteudo {
+    width: 615px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.apresentacao_conteudo_titulo {
+    font-size: 30px;
+    font-family: "Krona One", sans-serif;
+}
+.apresentação__conteudo_texto {
+    font-size: 20px;
+    font-family: "Montserra", sans-serif;
+}
+
+.apresentacao_botoes_links {
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.links {
+    font-family: 'Krona One', 'sans-serif';
+    font-weight: 400;
+    font-size: 24px;
+}
+
+.boton_link {
+    display: flex;
+    /*background-color: #22d4FD;*/
+    /*background: linear-gradient(to bottom, #50B9FF, #007ACC);*/
+    border:  2px solid #22D4FD;
+    width: 378px;
+    text-align: center;
+    border-radius: 12px;
+    font-size: 25px;
+    padding: 21px 0;
+    text-decoration: none;
+    color: black;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: bold;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    
+}
+
+.boton_link img{
+    display: flex;
+    width: 10%;
+    justify-content:center
+    /*height: 5%;*/
+    
+}
+
+.titulo_apresentacao {
+   color: #5ce7ff;
+   font-family: "Krona One", sans-serif;
+   font-size: 48px;
+}
